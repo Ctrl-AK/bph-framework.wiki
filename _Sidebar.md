@@ -1,6 +1,6 @@
-**1. [Introduction](../Introduction)**
+**1. [Introduction](../wiki/Introduction)**
 
-**1. [Installation](../Installation)**
+**1. [Installation](../wiki/Installation)**
 
 **1. [License](../../blob/master/LICENSE)**
 
