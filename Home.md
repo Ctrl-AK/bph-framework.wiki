@@ -1,1 +1,3 @@
-Welcome to the BLACKPHENIX FRAMEWORK wiki!
+# Welcome to the BLACKPHENIX FRAMEWORK wiki!
+
+BLACKPHENIX is an open source malware analysis automation framework composed of several services, scripts, plug-ins, and tools and is based on a Command-and-Control (C&C) architecture
