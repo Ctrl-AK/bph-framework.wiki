@@ -1,8 +1,6 @@
-# FAQ
-FAQ
+1. [Introduction](../Introduction)
 
-# Introduction
-Introduction
+1. [Installation](../Installation)
 
-# Installation
-Installation 
+1. [License](../../blob/master/LICENSE)
+
